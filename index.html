@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <h2>Agro<span>Sustentável</span></h2>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#tecnologia">Tecnologia</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p>O equilíbrio perfeito entre a alta produtividade no campo e a preservação do meio ambiente.</p>
+            <a href="#pilares" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="sections">
+        <div class="container">
+            <h2 class="section-title">Nossos Pilares</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Produtividade</h3>
+                    <p>Otimização do uso da terra com técnicas modernas para garantir a segurança alimentar global de forma eficiente.</p>
+                </div>
+                <div class="card">
+                    <h3>Preservação</h3>
+                    <p>Práticas que protegem os recursos hídricos, combatem a erosão do solo e mantêm a biodiversidade local ativa.</p>
+                </div>
+                <div class="card">
+                    <h3>Inovação</h3>
+                    <p>Uso de inteligência de dados e energias renováveis para reduzir drasticamente a pegada de carbono no campo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="sections bg-light">
+        <div class="container">
+            <h2 class="section-title">Tecnologia no Campo</h2>
+            <p class="text-center">Clique nos botões abaixo para ver como a tecnologia transforma o setor:</p>
+            
+            <div class="tab-container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="mudarAba('drones')">Drones & IA</button>
+                    <button class="tab-btn" onclick="mudarAba('Agrofloresta')">Agrofloresta</button>
+                    <button class="tab-btn" onclick="mudarAba('bioinsumos')">Bioinsumos</button>
+                </div>
+                <div id="tab-content" class="tab-content-box">
+                    <h3>Drones & IA</h3>
+                    <p>Mapeamento térmico e análise de solo em tempo real, aplicando insumos apenas onde é estritamente necessário e evitando desperdícios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="container text-center">
+            <h3>Junte-se ao Movimento Sustentável</h3>
+            <p>Seja parte da evolução que alimenta o mundo protegendo o amanhã.</p>
+            <p class="footer-copy">&copy; 2026 AgroSustentável. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
